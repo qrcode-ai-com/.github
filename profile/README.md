@@ -170,6 +170,8 @@ The Rust, Node.js, browser and Python packages hold the engine. The Go and PHP p
 | :---: | --- | --- |
 | <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/mark-docker-dark.png?v=111f4320e3a8"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/mark-docker-light.png?v=0e33dac05ba7" alt="Container image" width="40" height="40"></picture></a><br>**GHCR** | [`ghcr.io/qrcode-ai-com/qrcode-barcode-scanner`](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner) on GitHub Container Registry. The [container guide](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/distribution/README.md#cli-and-containers) shows how to run it. | Linux AMD64 and ARM64 |
 
+[Try Scan Lab](https://github.com/qrcode-ai-com/.github/tree/main/profile/assets/ecr-public#try-it-on-your-device) to scan three sample labels offline in your browser, then verify all six results with Docker.
+
 ### AI agents
 
 <p align="center">
