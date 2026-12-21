@@ -38,8 +38,21 @@ jobs:
           image=ghcr.io/qrcode-ai-com/qrcode-barcode-scanner@sha256:4fad14ab9968fef23603a167a80fc327b0fac30140a973744734a3185bc23a8a
           grep -Fx "image=$image" scan.sh
           unzip -tq QR-Code-AI-Scan-Lab.zip
-          for file in parcel.png rack.png workshop.png; do
+          for file in parcel.png rack.png workshop.png scan.sh; do
             unzip -p QR-Code-AI-Scan-Lab.zip "samples/$file" | cmp - "$file"
           done
           sh scan.sh
           test "$(docker image inspect "$image" --format '{{.Os}}/{{.Architecture}}')" = "$PLATFORM"
+      - name: Compare the anonymous downloads with the samples tested above
+        if: matrix.platform == 'linux/amd64' && (github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository)
+        working-directory: profile/assets/ecr-public
+        env:
+          REVISION: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          set -euo pipefail
+          base="https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$REVISION/profile/assets/ecr-public"
+          for file in QR-Code-AI-Scan-Lab.zip parcel.png rack.png workshop.png parcel-scan.gif rack.gif workshop.gif check-results.gif; do
+            curl -fsSL --proto '=https' --max-time 90 --retry 3 "$base/$file" -o "$RUNNER_TEMP/$file"
+            cmp "$file" "$RUNNER_TEMP/$file"
+            sha256sum "$file"
+          done
