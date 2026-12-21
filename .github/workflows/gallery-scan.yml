@@ -1,0 +1,45 @@
+name: QR Code AI container samples
+
+on:
+  pull_request:
+    paths:
+      - 'profile/assets/ecr-public/**'
+      - '.github/workflows/gallery-scan.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: ubuntu-24.04
+            platform: linux/amd64
+          - runner: ubuntu-24.04-arm
+            platform: linux/arm64
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check the downloadable lab and three labels
+        working-directory: profile/assets/ecr-public
+        env:
+          DOCKER_CONFIG: ${{ runner.temp }}/scan-public
+          PLATFORM: ${{ matrix.platform }}
+        run: |
+          set -euo pipefail
+          mkdir -m 700 "$DOCKER_CONFIG"
+          printf '%s\n' '{"auths":{"https://index.docker.io/v1/":{}}}' > "$DOCKER_CONFIG/config.json"
+          image=ghcr.io/qrcode-ai-com/qrcode-barcode-scanner@sha256:4fad14ab9968fef23603a167a80fc327b0fac30140a973744734a3185bc23a8a
+          grep -Fx "image=$image" scan.sh
+          unzip -tq QR-Code-AI-Scan-Lab.zip
+          for file in parcel.png rack.png workshop.png; do
+            unzip -p QR-Code-AI-Scan-Lab.zip "samples/$file" | cmp - "$file"
+          done
+          sh scan.sh
+          test "$(docker image inspect "$image" --format '{{.Os}}/{{.Architecture}}')" = "$PLATFORM"
