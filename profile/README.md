@@ -1,10 +1,10 @@
 <p align="center">
   <a href="https://qrcode-ai.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" type="image/webp" srcset="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/hero-dark.webp?v=9266c9c7a2b8">
-      <source type="image/webp" srcset="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/hero-light.webp?v=95da8a16b7ad">
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/hero-dark.gif?v=f61857923b22">
-      <img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/hero-light.gif?v=aa2d5e0f3f0b" alt="QR Code AI, open source: open-source QR code and barcode scanning. One Rust engine reads a QR code and a barcode, for Rust, Node.js, the browser, Python, Go, PHP and the command line." width="100%">
+      <source media="(prefers-color-scheme: dark)" type="image/webp" srcset="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/hero-dark.webp?v=b462a6da721a">
+      <source type="image/webp" srcset="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/hero-light.webp?v=cec8cb167951">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/hero-dark.gif?v=5d589fc5a5d5">
+      <img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/hero-light.gif?v=c2831947244b" alt="Open-source QR code and barcode scanner by QR Code AI: one photo of a market table, five codes read, a QR code, an EAN-13, a Data Matrix, a Code 128 and an Aztec code. For Rust, Node.js, the browser, Python, Go, PHP and the command line." width="100%">
     </picture>
   </a>
 </p>
@@ -40,7 +40,7 @@ The sample holds two codes. The JSON report gives both: the QR code `https://qrc
 | **.NET** | `dotnet add package QRCodeAI.QRCodeBarcodeScanner` | [NuGet](https://www.nuget.org/packages/QRCodeAI.QRCodeBarcodeScanner) |
 | **Flutter** | `flutter pub add qr_barcode_scanner` | [pub.dev](https://pub.dev/packages/qr_barcode_scanner) · Android and iOS |
 | **Swift** | `https://github.com/qrcode-ai-com/qrcode-barcode-scanner-swift.git` in Xcode's **Add Package Dependencies** | [Swift Package Index](https://swiftpackageindex.com/qrcode-ai-com/qrcode-barcode-scanner-swift) · iOS and macOS |
-| **Android** | `implementation("com.github.qrcode-ai-com:qrcode-barcode-scanner:0.14.0")` with the JitPack repository | [JitPack](https://jitpack.io/#qrcode-ai-com/qrcode-barcode-scanner) · [mobile guide](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/api/mobile.mdx) |
+| **Android** | `implementation("com.github.qrcode-ai-com:qrcode-barcode-scanner:0.14.1")` with the JitPack repository | [JitPack](https://jitpack.io/#qrcode-ai-com/qrcode-barcode-scanner) · [mobile guide](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/api/mobile.mdx) |
 
 The Go and PHP packages hold no decoder: each one drives the `qrscan` command you installed and returns its report.
 
@@ -92,8 +92,8 @@ The [distribution guide](https://github.com/qrcode-ai-com/qrcode-barcode-scanner
 <p align="center">
   <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust#supported-formats">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/formats-dark.gif?v=92fa0e8084df">
-      <img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/formats-light.gif?v=bdfe5fc5f9b3" alt="The code families the engine reads: QR codes, matrix and stacked codes such as Data Matrix, retail barcodes such as EAN-13, and other linear barcodes such as Code 128." width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/formats-dark.gif?v=5ff78a54fe52">
+      <img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/formats-light.gif?v=e1461b6e7066" alt="Supported QR code and barcode formats, each read on an object: a QR code on a museum sign, a Data Matrix on a cream box, an EAN-13 on a can and a Code 128 on a receipt." width="100%">
     </picture>
   </a>
 </p>
