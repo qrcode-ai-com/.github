@@ -24,20 +24,20 @@
 ```sh
 brew install qrcode-ai-com/tap/qrscan
 curl -fsSLO https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/scenes/market.jpg
-qrscan market.jpg --budget-ms 0 | jq -ac '.detections[] | [.symbology, .content.text]'
+qrscan market.jpg --plain --budget-ms 0
 ```
 
 This is the photo at the top of the page. One scan reads its five codes, in five formats:
 
 ```text
-["qr_code","https://qrcode-ai.com"]
-["data_matrix","CRATE-07"]
-["aztec","PAID 14.50"]
-["ean13","2400612002405"]
-["code128","48120612"]
+qr_code	https://qrcode-ai.com
+data_matrix	CRATE-07
+aztec	PAID 14.50
+ean13	2400612002405
+code128	48120612
 ```
 
-`qrscan` prints a JSON report, with the position of each code, and [`jq`](https://jqlang.org) picks two fields of it. No Homebrew? Pick another route below: they all return the same report.
+`--plain` prints one line for each code: its format and its text. Without it, `qrscan` prints a JSON report, with the position of each code. No Homebrew? Pick another route below: they all return the same report.
 
 ## Add it to your application
 
@@ -50,9 +50,10 @@ This is the photo at the top of the page. One scan reads its five codes, in five
 | <a href="https://pkg.go.dev/github.com/qrcode-ai-com/qrcode-barcode-scanner-go"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/mark-lang-go-dark.png?v=b6dbac901176"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/mark-lang-go-light.png?v=1983a9eb7344" alt="Go" width="40" height="40"></picture></a><br>**Go** | `go get github.com/qrcode-ai-com/qrcode-barcode-scanner-go` | [pkg.go.dev](https://pkg.go.dev/github.com/qrcode-ai-com/qrcode-barcode-scanner-go) · drives the installed `qrscan` |
 | <a href="https://packagist.org/packages/qrcode-ai-com/qrcode-barcode-scanner"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/mark-lang-php-dark.png?v=3800932934c8"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/mark-lang-php-light.png?v=7bdd6884b3a4" alt="PHP" width="40" height="40"></picture></a><br>**PHP** | `composer require qrcode-ai-com/qrcode-barcode-scanner` | [Packagist](https://packagist.org/packages/qrcode-ai-com/qrcode-barcode-scanner) · drives the installed `qrscan` |
 | **.NET** | `dotnet add package QRCodeAI.QRCodeBarcodeScanner` | [NuGet](https://www.nuget.org/packages/QRCodeAI.QRCodeBarcodeScanner) |
+| **Ruby** | `gem install qrcode-barcode-scanner` | [RubyGems](https://rubygems.org/gems/qrcode-barcode-scanner) |
 | **Flutter** | `flutter pub add qr_barcode_scanner` | [pub.dev](https://pub.dev/packages/qr_barcode_scanner) · Android and iOS |
 | **Swift** | `https://github.com/qrcode-ai-com/qrcode-barcode-scanner-swift.git` in Xcode's **Add Package Dependencies** | [Swift Package Index](https://swiftpackageindex.com/qrcode-ai-com/qrcode-barcode-scanner-swift) · iOS and macOS |
-| **Android** | `implementation("com.github.qrcode-ai-com:qrcode-barcode-scanner:0.14.1")` with the JitPack repository | [JitPack](https://jitpack.io/#qrcode-ai-com/qrcode-barcode-scanner) · [mobile guide](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/api/mobile.mdx) |
+| **Android** | `implementation("com.github.qrcode-ai-com:qrcode-barcode-scanner:0.15.0")` with the JitPack repository | [JitPack](https://jitpack.io/#qrcode-ai-com/qrcode-barcode-scanner) · [mobile guide](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/api/mobile.mdx) |
 
 The Go and PHP packages hold no decoder: each one drives the `qrscan` command you installed and returns its report.
 
@@ -65,8 +66,11 @@ The Go and PHP packages hold no decoder: each one drives the `qrscan` command yo
 | **Chocolatey** | `choco install qrcode-barcode-scanner` | [Windows x64](https://community.chocolatey.org/packages/qrcode-barcode-scanner) |
 | <a href="https://crates.io/crates/qrcode-barcode-scanner-cli"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/mark-rust-dark.png?v=29c91f35ae96"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/mark-rust-light.png?v=dfee0b65843e" alt="crates.io" width="40" height="40"></picture></a><br>**Cargo** | `cargo install qrcode-barcode-scanner-cli --locked` | Any Rust toolchain |
 | <a href="https://aur.archlinux.org/packages/qrcode-barcode-scanner-bin"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/mark-archlinux-dark.png?v=a5c779b6e553"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/mark-archlinux-light.png?v=321428bf3921" alt="Arch Linux" width="40" height="40"></picture></a><br>**Arch Linux** | [`qrcode-barcode-scanner-bin`](https://aur.archlinux.org/packages/qrcode-barcode-scanner-bin) in the AUR | x86_64 and aarch64 |
-| <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/tag/linux-packages-v0.14.1"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/mark-debian-dark.png?v=fe0bc2eb1292"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/mark-debian-light.png?v=b0dbf95cf37d" alt="Debian" width="40" height="40"></picture></a><br>**Debian, Ubuntu** | [Download the `.deb`](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/tag/linux-packages-v0.14.1) | Debian 12, Ubuntu 24.04 |
-| <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/tag/rpm-packages-v0.14.1"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/mark-fedora-dark.png?v=cf9efdf2c0c6"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/mark-fedora-light.png?v=6376f4214086" alt="Fedora" width="40" height="40"></picture></a><br>**Fedora** | `sudo dnf copr enable thibautmelen/qrcode-barcode-scanner`<br>`sudo dnf install qrcode-barcode-scanner` | [Fedora 43 to 45, EPEL 9 and 10](https://copr.fedorainfracloud.org/coprs/thibautmelen/qrcode-barcode-scanner/), or [download the `.rpm`](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/tag/rpm-packages-v0.14.1) |
+| <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/tag/linux-packages-v0.15.0"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/mark-debian-dark.png?v=fe0bc2eb1292"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/mark-debian-light.png?v=b0dbf95cf37d" alt="Debian" width="40" height="40"></picture></a><br>**Debian, Ubuntu** | [Download the `.deb`](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/tag/linux-packages-v0.15.0) | Debian 12, Ubuntu 24.04 |
+| <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/tag/rpm-packages-v0.15.0"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/mark-fedora-dark.png?v=cf9efdf2c0c6"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/mark-fedora-light.png?v=6376f4214086" alt="Fedora" width="40" height="40"></picture></a><br>**Fedora** | `sudo dnf copr enable thibautmelen/qrcode-barcode-scanner`<br>`sudo dnf install qrcode-barcode-scanner` | [Fedora 43 to 45, EPEL 9 and 10](https://copr.fedorainfracloud.org/coprs/thibautmelen/qrcode-barcode-scanner/), or [download the `.rpm`](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/tag/rpm-packages-v0.15.0) |
+| **Snap Store** | `sudo snap install qrcode-barcode-scanner`<br>`sudo snap alias qrcode-barcode-scanner.qrscan qrscan` | [Linux with snapd, x86_64 and aarch64](https://snapcraft.io/qrcode-barcode-scanner) |
+| **Ubuntu archive** | `sudo add-apt-repository ppa:qrcode-ai-com/qrcode-barcode-scanner`<br>`sudo apt install qrcode-barcode-scanner` | [Ubuntu 24.04 and 26.04](https://launchpad.net/~qrcode-ai-com/+archive/ubuntu/qrcode-barcode-scanner) |
+| **openSUSE** | `sudo zypper addrepo https://download.opensuse.org/repositories/home:/qrcode-ai-com/openSUSE_Tumbleweed/home:qrcode-ai-com.repo`<br>`sudo zypper install qrcode-barcode-scanner` | [Tumbleweed, x86_64](https://build.opensuse.org/package/show/home:qrcode-ai-com/qrcode-barcode-scanner) |
 | **Nix** | `nix profile install github:qrcode-ai-com/nix-packages` | [Linux and macOS on Apple silicon](https://github.com/qrcode-ai-com/nix-packages) |
 | **Termux** | `pkg install tur-repo`, then `pkg install qrcode-barcode-scanner` | [Android phones and tablets](https://github.com/termux-user-repository/tur/tree/master/tur/qrcode-barcode-scanner) |
 | <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/mark-github-dark.png?v=1beef6411e01"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/mark-github-light.png?v=84629428944a" alt="GitHub Releases" width="40" height="40"></picture></a><br>**Any system** | [Download and verify an archive](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/distribution/cli/README.md#download-and-verify), or [run the AppImage](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/distribution/README.md#cli-and-containers) | macOS, GNU/Linux, Windows |
