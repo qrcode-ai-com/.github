@@ -113,6 +113,35 @@ The [install page](https://qrcode-ai-com.github.io/install/) lists every other r
 
 The [distribution guide](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/distribution/README.md) gives the state of every other package and recipe. New to all this? The [guide](https://qrcode-ai-com.gitbook.io/qrcode-barcode-scanner) has [ten tutorials with real photos](https://qrcode-ai-com.gitbook.io/qrcode-barcode-scanner/tutorials).
 
+## See it at work
+
+Twelve short films, one for each tool, with captions in 40 languages.
+
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="https://www.youtube.com/watch?v=pNo1yQArn6o"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/film-web.webp?v=b16bb2d9b473" width="100%" alt="Film: the orange eye of an owl beside the QR code of a plant label, and the words Your web page can see"></a><br><a href="https://www.youtube.com/watch?v=pNo1yQArn6o"><b>In your web page</b></a></td>
+    <td align="center" width="33%"><a href="https://www.youtube.com/watch?v=-jW8lIWXmTo"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/film-python.webp?v=7228782d0963" width="100%" alt="Film: three lit arrows, a concert poster with a QR code, and the words Scan codes in Python"></a><br><a href="https://www.youtube.com/watch?v=-jW8lIWXmTo"><b>In Python</b></a></td>
+    <td align="center" width="33%"><a href="https://www.youtube.com/watch?v=VS0ejJbG1rA"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/film-agents.webp?v=e6f4cc26838d" width="100%" alt="Film: a blue parcel with a barcode on its label, and the words Your agent can read this"></a><br><a href="https://www.youtube.com/watch?v=VS0ejJbG1rA"><b>With an AI agent</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="https://www.youtube.com/watch?v=8rZXhtEaiGg"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/film-action.webp?v=79c02a603c0a" width="100%" alt="Film: a sheet of blue menus with green ticks, a red cross on one, and the words One code is broken"></a><br><a href="https://www.youtube.com/watch?v=8rZXhtEaiGg"><b>In GitHub Actions</b></a></td>
+    <td align="center" width="33%"><a href="https://www.youtube.com/watch?v=9E3O3EegT_8"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/film-obsidian.webp?v=d665eba4dc37" width="100%" alt="Film: four books with codes on their covers, each code writing its line in a note, and the words From photo to note"></a><br><a href="https://www.youtube.com/watch?v=9E3O3EegT_8"><b>In Obsidian</b></a></td>
+    <td align="center" width="33%"><a href="https://www.youtube.com/watch?v=4WcCA1qpAgY"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/film-vscode.webp?v=4f139254ade5" width="100%" alt="Film: the barcode of a can of soda becomes a number in a line of code"></a><br><a href="https://www.youtube.com/watch?v=4WcCA1qpAgY"><b>In VS Code</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="https://www.youtube.com/watch?v=AQG6EoAth6g"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/film-firefox.webp?v=6c0eba2baec6" width="100%" alt="Film: a right-click on the QR code of a concert poster, and the command Scan this image"></a><br><a href="https://www.youtube.com/watch?v=AQG6EoAth6g"><b>In Firefox</b></a></td>
+    <td align="center" width="33%"><a href="https://www.youtube.com/watch?v=v5ir2bSVHMo"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/film-wordpress.webp?v=aeec3b934272" width="100%" alt="Film: a QR code between four wooden piers on turquoise water, and the words Scan it in WordPress"></a><br><a href="https://www.youtube.com/watch?v=v5ir2bSVHMo"><b>In WordPress</b></a></td>
+    <td align="center" width="33%"><a href="https://www.youtube.com/watch?v=IadBN76VTu4"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/film-n8n.webp?v=a4dfd7bad347" width="100%" alt="Film: a medicine box in a workflow, and a table with its product number, its lot and its date"></a><br><a href="https://www.youtube.com/watch?v=IadBN76VTu4"><b>In n8n</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="https://www.youtube.com/watch?v=ENBCaY-R1iA"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/film-comfyui.webp?v=48cd47072218" width="100%" alt="Film: two artistic QR codes: no code found on an octopus, a score of 72 on a beach"></a><br><a href="https://www.youtube.com/watch?v=ENBCaY-R1iA"><b>In ComfyUI</b></a></td>
+    <td align="center" width="33%"><a href="https://www.youtube.com/watch?v=lkBBN72l4_s"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/film-joomla.webp?v=82c9e372b55d" width="100%" alt="Film: a page of a Joomla site lists the five codes of a market photo"></a><br><a href="https://www.youtube.com/watch?v=lkBBN72l4_s"><b>In Joomla</b></a></td>
+    <td align="center" width="33%"><a href="https://www.youtube.com/watch?v=xjEwnzV0dQE"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/film-qrscan.webp?v=82cdc3eda33e" width="100%" alt="Film: a market table with five codes, and the five lines that qrscan prints"></a><br><a href="https://www.youtube.com/watch?v=xjEwnzV0dQE"><b>In a terminal</b></a></td>
+  </tr>
+</table>
+
+[All the films in one playlist](https://www.youtube.com/playlist?list=PLMOI-vrqCdJk) · [films with their steps, in 40 languages](https://qrcode-ai-com.github.io/videos/)
+
 ## What it reads
 
 <p align="center">
