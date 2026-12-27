@@ -115,12 +115,17 @@ The [distribution guide](https://github.com/qrcode-ai-com/qrcode-barcode-scanner
 
 ## See it at work
 
-Fifteen short films, one for each tool, with captions in 40 languages.
+Eighteen short films, one for each tool, with captions in 40 languages.
 
 <table>
   <tr>
     <td align="center" width="33%"><a href="https://www.youtube.com/watch?v=pNo1yQArn6o"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/film-web.webp?v=b16bb2d9b473" width="100%" alt="Film: the orange eye of an owl beside the QR code of a plant label, and the words Your web page can see"></a><br><a href="https://www.youtube.com/watch?v=pNo1yQArn6o"><b>In your web page</b></a></td>
+    <td align="center" width="33%"><a href="https://www.youtube.com/watch?v=pcKuvj0HXIY"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/film-node.webp?v=e7a5603d1355" width="100%" alt="Film: a ginger cat stops a round belt of sushi that small mallets play, beside a QR code and the word Node.js"></a><br><a href="https://www.youtube.com/watch?v=pcKuvj0HXIY"><b>In Node.js</b></a></td>
     <td align="center" width="33%"><a href="https://www.youtube.com/watch?v=-jW8lIWXmTo"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/film-python.webp?v=7228782d0963" width="100%" alt="Film: three lit arrows, a concert poster with a QR code, and the words Scan codes in Python"></a><br><a href="https://www.youtube.com/watch?v=-jW8lIWXmTo"><b>In Python</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="https://www.youtube.com/watch?v=taqx5gRnKs8"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/film-php.webp?v=475fee3b918b" width="100%" alt="Film: the letters PHP on a piano with red and white keys, beside a photo of a café table with a QR code"></a><br><a href="https://www.youtube.com/watch?v=taqx5gRnKs8"><b>In PHP</b></a></td>
+    <td align="center" width="33%"><a href="https://www.youtube.com/watch?v=lNQG8PjaLhM"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/film-dotnet.webp?v=acc7348a7eca" width="100%" alt="Film: four green bars form the sign # around the QR code of a label, beside the words See sharp"></a><br><a href="https://www.youtube.com/watch?v=lNQG8PjaLhM"><b>In C# and .NET</b></a></td>
     <td align="center" width="33%"><a href="https://www.youtube.com/watch?v=QmjS2ZhX_DE"><img src="https://raw.githubusercontent.com/qrcode-ai-com/.github/main/profile/assets/film-rust.webp?v=30591ac846ae" width="100%" alt="Film: cherry juice splashes on a QR code made of coloured blocks, beside the words Scan codes in Rust"></a><br><a href="https://www.youtube.com/watch?v=QmjS2ZhX_DE"><b>In Rust</b></a></td>
   </tr>
   <tr>
